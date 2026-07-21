@@ -1,0 +1,428 @@
+/* =========================
+   MERI'S BAKESHOP CAFE
+   Main Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #2b2118;
+    background: #fffaf5;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+    color: white;
+}
+
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+
+.navbar a {
+    transition: 0.3s;
+}
+
+
+.navbar a:hover {
+    opacity: 0.7;
+}
+
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ),
+    url("hero1.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    color: white;
+}
+
+
+.hero-content {
+    width: 100%;
+    padding: 0 8%;
+    max-width: 900px;
+}
+
+
+.location {
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+
+.hero h1 {
+    font-size: clamp(3rem, 7vw, 6rem);
+    line-height: 1.1;
+}
+
+
+.hero p {
+    margin: 25px 0;
+    font-size: 1.1rem;
+}
+
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.button {
+
+    display: inline-block;
+    padding: 14px 32px;
+
+    background: white;
+    color: #2b2118;
+
+    border-radius: 50px;
+
+    font-weight: 500;
+
+    transition: .3s;
+
+}
+
+
+.button:hover {
+
+    transform: translateY(-3px);
+
+}
+
+
+.button.dark {
+
+    background:#2b2118;
+    color:white;
+
+}
+
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+
+.section {
+
+    padding: 100px 8%;
+
+}
+
+
+.light {
+
+    background:#f5eee6;
+
+}
+
+
+.container {
+
+    max-width:1200px;
+    margin:auto;
+
+}
+
+
+h2 {
+
+    font-size:3rem;
+    text-align:center;
+    margin-bottom:50px;
+
+}
+
+
+
+/* =========================
+   ABOUT
+========================= */
+
+
+.two-column {
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+
+}
+
+
+.main-image {
+
+    width:100%;
+    border-radius:20px;
+
+}
+
+
+.text p {
+
+    margin-bottom:20px;
+    color:#625448;
+
+}
+
+
+
+/* =========================
+   CARDS
+========================= */
+
+
+.cards {
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+
+.card {
+
+    background:white;
+
+    padding:40px 30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+.card:hover {
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.card h3 {
+
+    font-size:1.5rem;
+    margin-bottom:15px;
+
+}
+
+
+
+/* =========================
+   GALLERY
+========================= */
+
+
+.gallery {
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+
+.gallery img {
+
+    width:100%;
+
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    transition:.3s;
+
+}
+
+
+.gallery img:hover {
+
+    transform:scale(1.03);
+
+}
+
+
+
+/* =========================
+   CONTACT
+========================= */
+
+
+.contact {
+
+    text-align:center;
+
+}
+
+
+.contact a {
+
+    font-weight:600;
+
+}
+
+
+
+iframe {
+
+    margin-top:40px;
+
+    border-radius:20px;
+
+}
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+
+footer {
+
+    background:#2b2118;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+
+
+
+/* =========================
+   MOBILE
+========================= */
+
+
+@media(max-width:800px){
+
+
+.navbar {
+
+    flex-direction:column;
+    gap:20px;
+
+}
+
+
+.navbar ul {
+
+    gap:15px;
+
+    font-size:.9rem;
+
+}
+
+
+.two-column {
+
+    grid-template-columns:1fr;
+
+}
+
+
+.cards {
+
+    grid-template-columns:1fr;
+
+}
+
+
+.gallery {
+
+    grid-template-columns:1fr;
+
+}
+
+
+.hero h1 {
+
+    font-size:3rem;
+
+}
+
+
+h2 {
+
+    font-size:2.2rem;
+
+}
+
+
+}
